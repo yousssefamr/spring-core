@@ -1,0 +1,17 @@
+package com.example.springcore.bean.ex6;
+
+import org.springframework.beans.factory.config.BeanDefinition;
+import org.springframework.context.annotation.Lazy;
+import org.springframework.context.annotation.Scope;
+import org.springframework.stereotype.Component;
+
+
+@Component
+@Scope(BeanDefinition.SCOPE_SINGLETON)
+@Lazy
+public class MyService {
+    public MyService() {
+        System.out.println("MyService() is created");
+    }
+    // Business logic here.
+}
